@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Waste-to-SoAiI",
+  "description": "Aplikasi manajemen konversi sampah organik berbasis AI dan IoT untuk pertanian adaptif iklim.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
